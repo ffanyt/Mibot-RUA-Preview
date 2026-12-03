@@ -1,0 +1,4 @@
+Before choosing the next episode:
+1. Review this episode's experiences (search_experience(run="current")) and log important ones you did not record.
+2. Update the skills: write skills for know-how this episode supported (write_skill), add this episode's evidence to skills and tools you used or tested (add_evidence: effective or failed, citing a frame or command), and revise or retire skills the evidence contradicts. Put unresolved or conflicting conclusions in the task brief's open questions (update_brief) rather than in a skill. If this episode changed what you believe is the best approach end to end, update "Best-known approach" too, tagging each statement with the layouts where it was judged effective and noting typical physical step costs.
+3. Call plan_next_episode with your decision and a handoff for your next episode: what worked (and which command to replay up to, if you reset this layout), what failed, and what you will try next.

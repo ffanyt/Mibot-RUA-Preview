@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Xiaomi Mibot-RUA: A Harness for In-Loop Self-Improving Embodied Agents"
+authors:
+  - family-names: "Fan"
+    given-names: "Yutao"
+  - family-names: "Kang"
+    given-names: "Li"
+  - family-names: "Ni"
+    given-names: "Zhenyang"
+  - family-names: "Yu"
+    given-names: "Jiwen"
+  - family-names: "Zhou"
+    given-names: "Heng"
+  - family-names: "Qin"
+    given-names: "Yiran"
+  - family-names: "Kong"
+    given-names: "Tao"
+repository-code: "https://github.com/ffanyt/Mibot-RUA-Preview"
+license: MIT
+abstract: >-
+  Mibot-RUA is a closed-loop embodied coding agent for the RoboDojo benchmark. A frontier language model observes
+  three RGB cameras and the robot's proprioceptive state, writes Python against a compact Robot SDK in a persistent
+  session, and controls two ARX X5 arms. On each task the agent explores public development layouts to build text and
+  code knowledge, then freezes a verified snapshot for evaluation on layouts of other seeds; tasks without exploration
+  read general knowledge curated from the explored tasks.
+keywords:
+  - embodied agent
+  - robot manipulation
+  - language model
+  - RoboDojo

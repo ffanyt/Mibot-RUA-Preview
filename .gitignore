@@ -1,0 +1,33 @@
+# Credentials and local settings (credentials belong in ~/.config/robodojo/credentials/, never here)
+*.local.json
+*.secret.json
+.env
+.env.*
+*.pem
+*.key
+
+# Runs, recordings and media
+runs/
+eval_result/
+recording/
+*.mp4
+*.webm
+*.jsonl.gz
+*.log
+*.lock
+*.stderr
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
